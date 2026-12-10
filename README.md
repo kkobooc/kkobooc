@@ -1,23 +1,11 @@
-#### 🌱 DataOps Engineer
-```
-Data Analysis, ML, DL, Data Engineering, MLOps
-```
+## Jaecheol Choi
 
-#### 🛠️ Skills
-```
-- Data Handling: numpy, pandas, matplotlib, seaborn, plotly
-- Web: Crawling, FastAPI, Flask, Django, celery, rabbitMQ
-- Server & DB: Linux, AWS, MySQL, mongoDB
-- Machine Learning: sklearn, math & stats
-- Deep Learning: tensorflow, pytorch, NLP
-```
+Data Platform Engineer in Seoul.
 
-<a href="https://www.rocketpunch.com/@kkobooc"> <img src="https://blog.rocketpunch.com/wp-content/uploads/2020/05/로켓펀치로고.png" height="25" hspace="10"></a>
- [![Linkedin Badge](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/kkobooc2152)](https://www.linkedin.com/in/kkobooc2152)
+I build and run data platforms on top of solid infrastructure and databases: collection, warehousing, pipelines and the platforms around them. Today I set up Dataiku platforms in the closed networks of finance and manufacturing customers, including the pipelines that prepare data for AI agents and RAG.
 
-  <div align=center>
-    
-  [![Hits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2Fkkobooc&count_bg=%23E51E1E&title_bg=%231D1D1D&icon=&icon_color=%23E7E7E7&title=hits&edge_flat=false)](https://hits.seeyoufarm.com)
-  
-  </div>
-    
+**Data & DB** &nbsp; Airflow, Dataiku, ClickHouse, PostgreSQL, Elasticsearch, pgvector, AWS S3/Athena/Glue\
+**Infra & DevOps** &nbsp; Kubernetes, Docker, Linux, Ansible, GitHub Actions, Prometheus, AWS\
+**AI & Backend** &nbsp; Python, SQL, RAG, LangGraph, vLLM, FastAPI
+
+[Portfolio](https://portfolio.jcchoi.com) &nbsp;|&nbsp; [LinkedIn](https://www.linkedin.com/in/kkobooc2152) &nbsp;|&nbsp; kkobooc@gmail.com
